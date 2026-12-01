@@ -1,57 +1,74 @@
 <div align="center">
 
-# Filarix
+<img src="screenshots/logo.png" alt="Filarix">
 
-**A powerful, clean file manager for Android phones, tablets and TVs — with two panels, remote control, remote storages, root access and 20+ built-in tools.**
+**A clean, powerful file manager for Android phones, tablets and TVs.**
+Two panels, remote control, network storages, root and 20+ built-in tools.
 
 [English](README.md) | [Русский](README.ru.md)
 
-<img src="screenshots/sc.grid.jpg" width="220"> <img src="screenshots/sc.drawer.jpg" width="220"> <img src="screenshots/sc.memory.jpg" width="220"> <img src="screenshots/sc.play.jpg" width="220">
+<table>
+<tr><td align="center" valign="top"><img src="screenshots/sc.main.jpg" width="230"><br><sub>Detailed list</sub></td><td align="center" valign="top"><img src="screenshots/sc.writer.jpg" width="230"><br><sub>Cards</sub></td><td align="center" valign="top"><img src="screenshots/sc.gallery.jpg" width="230"><br><sub>Gallery</sub></td></tr>
+<tr><td align="center" valign="top"><img src="screenshots/sc.imgedit.jpg" width="230"><br><sub>Image editor</sub></td><td align="center" valign="top"><img src="screenshots/sc.birthday.jpg" width="230"><br><sub>Birthdays</sub></td><td align="center" valign="top"><img src="screenshots/sc.cards.jpg" width="230"><br><sub>Discount cards</sub></td></tr>
+</table>
 
 </div>
 
-Filarix opens as a calm, minimal file list and grows into a complete toolbox when you need it. Local storage, SD cards, FTP/SFTP/SMB/WebDAV servers and the root file system sit in one side menu. Documents, images, music, archives and text open right inside the app. A memory analyzer, an FTP server, a calculator, a code scanner and a dozen more utilities are one tap away. No tab bars, no clutter: just your files.
+Filarix opens as a calm, minimal file list and grows into a full toolbox when you need it. Local memory, SD cards, FTP, SFTP, SMB, WebDAV and root share one side menu. Documents, images, music, archives and code open inside the app.
 
 ## Why Filarix
 
-- **Simple.** One screen, one side menu. Everything else appears only when you open it.
-- **Clean.** Dark Material design, large readable lists, tiles and cards, no decorative noise.
-- **Multifunctional.** A file manager, a network client, a server, a viewer, an editor, a player and a set of utilities in one app of one style.
-- **Convenient.** Per-folder views, breadcrumbs, bookmarks, batch actions and a two-panel mode keep long operations short.
+- **Simple:** one screen, one side menu; the rest appears on demand.
+- **Clean:** dark Material design, large lists, tiles and cards.
+- **Multifunctional:** manager, network client, server, viewer, editor, player and utilities in one style.
+- **Convenient:** per-folder views, breadcrumbs, bookmarks, batch actions, two panels.
 
 ## What you get
 
 **Files**
-- Three folder views: list, grid and colored cards. The view and sorting can be set separately for each folder.
-- Sorting by name, type, size and date, folders first; permissions and dates shown right in the list.
-- Breadcrumb path, navigation history, bookmarks, home-screen shortcuts, hidden-files list, customizable standard folders.
-- Search by name and inside files, batch rename, copy / move / delete with conflict handling and a progress notification.
-- **Two file panels**: side by side in landscape, a swipe away in portrait.
-- File properties with tabs: basic info, permissions, checksums (MD5, SHA-1, SHA-256, SHA-512, CRC32), image, audio, video and APK details.
-- Archives: create **.zip, .7z and .tar.xz**, browse and extract popular formats as if they were folders, with passwords and filename-encoding choice.
+- List, grid and card views, set separately for each folder.
+- Sort by name, type, size, date; permissions and dates in the list.
+- Breadcrumbs, history, bookmarks, shortcuts, hidden-files list.
+- Search by name and inside files; batch rename; copy, move, delete with conflict handling and progress.
+- **Two panels:** side by side in landscape, swipe in portrait.
+- Properties: permissions, checksums (MD5, SHA-1, SHA-256, SHA-512, CRC32), image, audio, video, APK.
+- Archives: create **.zip, .7z, .tar.xz**; browse and extract like folders, with passwords and name encoding.
 
-**Storages and access**
+**Storages**
 - Internal memory, SD cards, USB, document trees.
-- **FTP, SFTP, SMB (with LAN discovery) and WebDAV** servers mounted like local folders.
-- **Root access** to the whole file system (owner, group, permissions, SELinux context); **Shizuku** is supported as an alternative to root.
-- **Built-in FTP server** with a quick-settings tile and notification: share your phone's files with a computer over Wi-Fi.
+- **FTP, SFTP, SMB** (with network discovery) and **WebDAV** as ordinary folders.
+- **Root** access (owner, group, permissions, SELinux) or **Shizuku**.
+- **Built-in FTP server** with a quick-settings tile.
 
-**Viewing and editing without leaving the app**
-- Documents: **PDF, DOCX, ODT, RTF, DOC, XLSX, XLS, ODS, PPTX, PPT, EPUB** with night mode.
-- Images with slideshow, a **gallery** of all picture folders, and an **image editor** (pen, arrow, oval, text, eraser, crop, color palette).
-- **Text editor** with syntax highlighting and encoding choice.
-- **Audio player** with a library of folders, covers from tags, playlists grouped by folder, and a playlist that slides up *over* the content while the control row stays on screen.
-- Terminal for the current folder.
-
-**Memory analyzer**
-- Colored tiles show how much space each folder takes, its share of the used space and item count. Tap to go deeper, delete what you do not need, see free space at the bottom.
+**Viewing and editing**
+- **PDF, DOCX, ODT, RTF, XLSX, ODS, PPTX, EPUB** and more, with night mode.
+- Image viewer, slideshow, **gallery** and **image editor** (pen, arrow, oval, text, eraser, crop).
+- **Text editor** with syntax highlighting and encodings; terminal.
+- **Player** with folder library, covers and a playlist that slides up while the controls stay on screen.
+- **Memory analyzer:** colored tiles show what takes space; tap to go deeper and delete.
 
 **Built-in tools**
-Activity Manager · Applications (user / system / disabled) · Calendar with reminders · Birthdays (from contacts, with widget) · Discount cards · Calculator (scientific) · Unit converter · Counters · Random numbers · BMI · Ruler · Protractor · Level · Plumb · Sound meter · Vibrometer · QR and barcode scanner · Uptime widget.
+- Activity Manager
+- Applications (user, system, disabled)
+- Calendar with reminders
+- Birthdays from contacts, with widget
+- Discount cards
+- Scientific calculator
+- Unit converter
+- Counters
+- Random numbers
+- BMI
+- Ruler
+- Protractor
+- Level and plumb
+- Sound meter
+- Vibrometer
+- QR and barcode scanner
+- Uptime widget
 
 **Comfort**
-- English and Russian interface, light/dark themes, backup and restore of all settings.
-- **Two-panel mode**, **Android TV** support and full **remote control** operation: D-pad focus, remote-key mapping and a TV menu.
+- English and Russian, light and dark themes, settings backup.
+- **Two panels, Android TV and full remote control:** D-pad focus, key mapping, TV menu.
 
 ## Supported files
 
@@ -61,67 +78,52 @@ Activity Manager · Applications (user / system / disabled) · Calendar with rem
 | **Audio** | .mp3, .wav, .ogg, .oga, .opus, .flac, .m4a, .aac, .wma, .mid, .midi, .amr |
 | **Video** | .mp4, .mkv, .avi, .mov, .wmv, .flv, .webm, .3gp, .mpeg, .mpg, .ts, .m4v |
 | **E-books and documents** | .pdf, .epub, .rtf, .doc, .docx, .dotx, .docm, .xls, .xlsx, .xltx, .xlsm, .xlsb, .ppt, .pptx, .ppsx, .potx, .pptm, .odt, .ott, .ods |
-| **Text and source code** | .txt, .md, .csv, .json, .xml, .html, .htm, .css, .js, .ts, .py, .java, .kt, .c, .cpp, .h, .sh, .bat, .yml, .yaml, .ini, .conf, .log, .properties |
-| **Archives and installers** | .zip, .rar, .7z, .tar, .gz, .tgz, .bz, .bz2, .xz, .lzma, .zst, .cab, .cpio, .deb, .rpm, .jar, .apk, .iso |
+| **Text and code** | .txt, .md, .csv, .json, .xml, .html, .htm, .css, .js, .ts, .py, .java, .kt, .c, .cpp, .h, .sh, .bat, .yml, .yaml, .ini, .conf, .log, .properties |
+| **Archives and packages** | .zip, .rar, .7z, .tar, .gz, .tgz, .bz, .bz2, .xz, .lzma, .zst, .cab, .cpio, .deb, .rpm, .jar, .apk, .iso |
 
 ## One app for every device
 
-Filarix is built so that files move freely between your **phone, tablet, TV and computer**.
+Files move freely between **phone, tablet, TV and computer**.
 
-- **Two panels.** On a tablet or a phone in landscape, two folders sit side by side: copy and move between them with no extra steps. In portrait the second panel is one swipe away.
-- **Android TV.** The whole interface works with a remote: D-pad focus ring, remappable remote keys and a dedicated TV menu. Browse a home server, play music and open documents from the couch.
-- **Remote control friendly.** Every list, dialog and tool can be operated with arrow keys, OK and Back.
-- **Phone ⇄ computer.** Start the built-in **FTP server** and open the phone from any computer or file manager over Wi-Fi, or connect Filarix to a computer's **SMB** share, **SFTP** or **WebDAV** server and copy files directly.
-- **Phone ⇄ TV ⇄ tablet.** Run Filarix on each device: any of them can be a client of the others' FTP server, or all of them can use one shared server on the network.
-- **Same look everywhere.** One interface, one set of tools and the same gestures on every screen size.
+- **Two panels:** copy between folders without extra steps.
+- **Android TV:** the whole interface works with a remote.
+- **Phone ⇄ computer:** start the built-in **FTP server**, or connect to a computer over **SMB, SFTP or WebDAV**.
+- **Phone ⇄ TV ⇄ tablet:** any device can be a client or a server for the others.
+- **Same look everywhere:** one interface and one set of tools.
 
 ## What makes it unique
 
-Plenty of apps manage files; a few add a server or a viewer. Filarix is different as a **combination**: the whole routine around files and the phone is built into one app and one visual language.
+Many apps manage files. Filarix is unique as a **combination**: the whole routine around files and the phone lives in one app and one style.
 
-- Copy a folder from an SFTP server, open the PDF inside, annotate a photo, check its SHA-256, and share the rest over the built-in FTP server — without installing anything else.
-- The memory analyzer, the player with a playlist drawer, a document reader and an image editor are first-class screens, not plug-ins.
-- Utilities that normally need ten separate apps (calculator, converter, ruler, level, sound meter, code scanner, calendar, birthdays, discount cards) live next to your files and look like the rest of the app.
-- The same app works on a phone, a tablet in two-panel mode and on a TV with a remote, and moves files between all of them and your computer.
+- Copy from SFTP, open a PDF, annotate a photo, check its SHA-256 and share the rest over FTP, all in one app.
+- Analyzer, player, reader and editor are full screens, not plug-ins.
+- A dozen utilities that usually need separate apps sit next to your files.
+- One app for a phone, a tablet in two-panel mode and a TV with a remote.
 
 ## Quick start
 
-1. Download the latest APK from the **Releases** page and install it (allow installation from this source if Android asks).
-2. Open Filarix and grant access to files when prompted.
-3. Open the side menu: pick a storage, add a remote server or choose a tool.
+1. Download the APK from **Releases** and install it.
+2. Grant file access.
+3. Open the side menu: pick a storage, add a server or choose a tool.
 
-Add a remote server: side menu → **+** → FTP / SFTP / SMB / WebDAV → enter the address and sign in. Enable root access or Shizuku in **Settings**. Start the FTP server from the **Remote access** item.
+Add a server: side menu → **+** → FTP / SFTP / SMB / WebDAV. Root and Shizuku: **Settings**. FTP server: **Remote access**.
 
 ## Screenshots
 
-### Files and storages
-
 <table>
-<tr><td align="center" valign="top"><img src="screenshots/sc.grid.jpg" width="200"><br><sub>Folders as a grid</sub></td><td align="center" valign="top"><img src="screenshots/sc.main.jpg" width="200"><br><sub>Detailed list</sub></td><td align="center" valign="top"><img src="screenshots/sc.writer.jpg" width="200"><br><sub>Cards view</sub></td><td align="center" valign="top"><img src="screenshots/sc.drawer.jpg" width="200"><br><sub>Storages and tools</sub></td></tr>
-</table>
-
-### Analyze, play, edit
-
-<table>
-<tr><td align="center" valign="top"><img src="screenshots/sc.memory.jpg" width="170"><br><sub>Memory analyzer</sub></td><td align="center" valign="top"><img src="screenshots/sc.play.jpg" width="170"><br><sub>Player</sub></td><td align="center" valign="top"><img src="screenshots/sc.playlist.jpg" width="170"><br><sub>Playlist</sub></td><td align="center" valign="top"><img src="screenshots/sc.imgedit.jpg" width="170"><br><sub>Image editor</sub></td><td align="center" valign="top"><img src="screenshots/sc.gallery.jpg" width="170"><br><sub>Gallery</sub></td></tr>
-</table>
-
-### Built-in tools
-
-<table>
-<tr><td align="center" valign="top"><img src="screenshots/sc.activity.jpg" width="200"><br><sub>Activity Manager</sub></td><td align="center" valign="top"><img src="screenshots/sc.app.jpg" width="200"><br><sub>Applications</sub></td><td align="center" valign="top"><img src="screenshots/sc.calc.jpg" width="200"><br><sub>Calculator</sub></td><td align="center" valign="top"><img src="screenshots/sc.calendar.jpg" width="200"><br><sub>Calendar</sub></td></tr>
-<tr><td align="center" valign="top"><img src="screenshots/sc.birthday.jpg" width="200"><br><sub>Birthdays</sub></td><td align="center" valign="top"><img src="screenshots/sc.cards.jpg" width="200"><br><sub>Discount cards</sub></td><td align="center" valign="top"><img src="screenshots/sc.converter.jpg" width="200"><br><sub>Unit converter</sub></td><td align="center" valign="top"><img src="screenshots/sc.bmi.jpg" width="200"><br><sub>BMI</sub></td></tr>
-<tr><td align="center" valign="top"><img src="screenshots/sc.ruler.jpg" width="200"><br><sub>Ruler</sub></td><td align="center" valign="top"><img src="screenshots/sc.scaner.jpg" width="200"><br><sub>Code scanner</sub></td><td align="center" valign="top"><img src="screenshots/sc.sound.jpg" width="200"><br><sub>Sound meter</sub></td><td align="center" valign="top"><img src="screenshots/sc.vibro.jpg" width="200"><br><sub>Vibrometer</sub></td></tr>
+<tr><td align="center" valign="top"><img src="screenshots/sc.grid.jpg" width="170"><br><sub>Grid</sub></td><td align="center" valign="top"><img src="screenshots/sc.drawer.jpg" width="170"><br><sub>Storages and tools</sub></td><td align="center" valign="top"><img src="screenshots/sc.memory.jpg" width="170"><br><sub>Memory analyzer</sub></td><td align="center" valign="top"><img src="screenshots/sc.play.jpg" width="170"><br><sub>Player</sub></td><td align="center" valign="top"><img src="screenshots/sc.playlist.jpg" width="170"><br><sub>Playlist</sub></td></tr>
+<tr><td align="center" valign="top"><img src="screenshots/sc.activity.jpg" width="170"><br><sub>Activity Manager</sub></td><td align="center" valign="top"><img src="screenshots/sc.app.jpg" width="170"><br><sub>Applications</sub></td><td align="center" valign="top"><img src="screenshots/sc.calc.jpg" width="170"><br><sub>Calculator</sub></td><td align="center" valign="top"><img src="screenshots/sc.calendar.jpg" width="170"><br><sub>Calendar</sub></td><td align="center" valign="top"><img src="screenshots/sc.converter.jpg" width="170"><br><sub>Converter</sub></td></tr>
+<tr><td align="center" valign="top"><img src="screenshots/sc.bmi.jpg" width="170"><br><sub>BMI</sub></td><td align="center" valign="top"><img src="screenshots/sc.ruler.jpg" width="170"><br><sub>Ruler</sub></td><td align="center" valign="top"><img src="screenshots/sc.scaner.jpg" width="170"><br><sub>Code scanner</sub></td><td align="center" valign="top"><img src="screenshots/sc.sound.jpg" width="170"><br><sub>Sound meter</sub></td><td align="center" valign="top"><img src="screenshots/sc.vibro.jpg" width="170"><br><sub>Vibrometer</sub></td></tr>
 </table>
 
 ## Permissions
 
-Filarix asks only for what a feature needs: file access (the file manager), network (remote storages and the FTP server), camera (code scanner, protractor), microphone (sound meter), contacts (birthdays), notifications (file operations, player, reminders) and vibration (vibrometer).
+Files, network (servers), camera (scanner, protractor), microphone (sound meter), contacts (birthdays), notifications, vibration (vibrometer): only where a feature needs them.
 
 ## Privacy
 
-Remote-server passwords and settings are stored on the device. Check what you share over the built-in FTP server and who is on your Wi-Fi network.
+Passwords and settings stay on the device. Mind what you share through the FTP server and who is on your Wi-Fi.
 
 ## Acknowledgements
 
-Parts of the file-system code come from [Material Files](https://github.com/zhanghai/MaterialFiles) by Hai Zhang. Document viewers are based on pdf.js, docx-preview, SheetJS and PPTXjs and ported from the docere project.
+Parts of the file-system code come from [Material Files](https://github.com/zhanghai/MaterialFiles) by Hai Zhang. Document viewers use pdf.js, docx-preview, SheetJS and PPTXjs, ported from docere.
