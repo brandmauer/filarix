@@ -100,6 +100,19 @@ Many apps manage files. Filarix is unique as a **combination**: the whole routin
 - A dozen utilities that usually need separate apps sit next to your files.
 - One app for a phone, a tablet in two-panel mode and a TV with a remote.
 
+## Drop dozens of apps: everything in one compact solution
+
+Filarix replaces a file manager, FTP/SFTP/SMB/WebDAV client, FTP server, document viewer, image and text editor, player, memory analyzer and a dozen utilities.
+
+- **Compact:** one light app instead of many.
+- **No ads:** no banners or promos in the interface.
+- **No tracking:** nobody sees which files and folders you open.
+- **No telemetry:** nothing is sent to the developer.
+- **No accounts:** no sign-up or login.
+- **Works offline:** the internet is needed only for network storages.
+- **Minimal permissions:** each one is requested only for its feature.
+- **Your data stays with you:** passwords and settings are stored on the device; settings can be backed up.
+
 ## Quick start
 
 1. Download the APK from **Releases** and install it.
